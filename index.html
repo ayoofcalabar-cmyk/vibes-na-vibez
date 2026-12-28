@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Vibes Na Vibez - Connect, discover, date and build meaningful relationships worldwide.">
+<title>Vibes Na Vibez | Connect Beyond Boundaries</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --red: #ed2525;
+  --dark: #090909;
+  --panel: #151515;
+  --white: #ffffff;
+  --muted: #a5a5a5;
+}
+
+body {
+  background: var(--dark);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  border-bottom: 1px solid #292929;
+  position: sticky;
+  top: 0;
+  background: #090909;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: var(--red);
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  border: none;
+  padding: 13px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #bd1717;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--red);
+}
+
+.hero {
+  min-height: 570px;
+  padding: 100px 7%;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 80% 30%, #481010 0%, transparent 48%),
+    #090909;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.tag {
+  color: #ff5555;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+h1 span {
+  color: var(--red);
+}
+
+.hero p {
+  color: #c4c4c4;
+  font-size: 18px;
+  max-width: 570px;
+  margin-bottom: 30px;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #292929;
+  border-radius: 13px;
+  padding: 30px;
+}
+
+.card .symbol {
+  font-size: 35px;
+}
+
+.card h3 {
+  margin: 15px 0 8px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.community {
+  background: #121212;
+  text-align: center;
+}
+
+.community h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.community p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+footer {
+  padding: 35px 7%;
+  border-top: 1px solid #292929;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer strong {
+  color: var(--red);
+}
+
+@media(max-width: 750px) {
+  header {
+    padding: 15px 5%;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 75px 6%;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">VIBES NA <span>VIBEZ</span></div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#community">Community</a>
+  </nav>
+
+  <a href="#community" class="btn">Join Us</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="tag">YOUR WORLD. YOUR PEOPLE. YOUR VIBE.</div>
+
+    <h1>
+      Connect Beyond
+      <span>Boundaries.</span>
+    </h1>
+
+    <p>
+      Welcome to Vibes Na Vibez, an international
+      social community where friendships begin,
+      meaningful connections grow and possibilities
+      have no boundaries.
+    </p>
+
+    <div class="actions">
+      <a href="#community" class="btn">Get Started</a>
+      <a href="#features" class="btn btn-outline">Explore Platform</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-heading">
+    <h2>More Than Just Social</h2>
+    <p>A new destination for people, connections and opportunities.</p>
+  </div>
+
+  <div class="features">
+
+    <div class="card">
+      <div class="symbol">🌍</div>
+      <h3>Global Community</h3>
+      <p>Discover people, cultures and communities from different parts of the world.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">❤️</div>
+      <h3>Dating & Relationships</h3>
+      <p>Explore meaningful romantic connections and discover compatible people.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🤝</div>
+      <h3>Friendship & Networking</h3>
+      <p>Build friendships, meet interesting people and expand your network.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="features">
+  <div class="section-heading">
+    <h2>Discover Your Vibe</h2>
+    <p>One platform. Multiple possibilities.</p>
+  </div>
+
+  <div class="features">
+
+    <div class="card">
+      <div class="symbol">👤</div>
+      <h3>Personal Profiles</h3>
+      <p>Create your identity and introduce yourself to the world.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">💬</div>
+      <h3>Social Connections</h3>
+      <p>Discover opportunities to communicate and interact with others.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">✨</div>
+      <h3>Premium Experiences</h3>
+      <p>A platform designed to grow with its community.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="community" id="community">
+  <h2>Your People Are Out There.</h2>
+  <p>Be part of a new global community. Your vibe starts here.</p>
+  <a href="mailto:ayoofcalabar@gmail.com?subject=Vibes%20Na%20Vibez%20Registration%20Interest" class="btn">
+    Contact Us To Join
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>VIBES NA VIBEZ</strong></p>
+  <p>Connect. Discover. Belong.</p>
+  <p>© 2026 Vibes Na Vibez. All rights reserved.</p>
+  <p>Created by Ayo Of Calabar.</p>
+</footer>
+
+</body>
+</html>
